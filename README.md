@@ -5,7 +5,7 @@
 - <b>AI Agents & Machine Learning (Python / Jupyter Notebook)</b>
   - [SACCO Member Case Preparation Agent](https://github.com/Omwesigye/SACCO-Member-Case-Preparation-Agent) — AI assistant that reads SACCO credit policies and by-laws, evaluates loan requests, computes repayment schedules, and packages case files
   - [Digital Marketing Agent](https://github.com/Omwesigye/Digital-marketing-agent) — AI-driven full-stack marketing automation platform for restaurants and local brands
-  - [Agentic Doctor Assistant](https://github.com/Omwesigye/Agentic-Doctor-Assistant) — Agentic AI medical assistant built in Python
+  - [Agentic Doctor Assistant](https://github.com/Omwesigye/Agentic-Doctor-Assistant) — Agentic AI medical assistant 
   - [Data Engineering](https://github.com/Omwesigye/data-engineering) — Data engineering pipelines and workflows in Python
   - [Soil Moisture Prediction Model](https://github.com/Omwesigye/soil_moisture_prediction_model) — Machine learning model for soil moisture prediction and recommendations
   - [Loan Prediction Model](https://github.com/Omwesigye/loan-_prediction-model) — Machine learning model for loan eligibility prediction
